@@ -1,0 +1,61 @@
+div{
+    float: left;
+}
+#Methode2{
+    height: 157px;
+    width: 150px;
+    background-color: #ce1b60;
+    position: sticky;
+    top: 20px;
+    margin-right: 20px;
+}
+#Methode3{
+    height: 157px;
+    width: 150px;
+    background-color: #ce1b60;
+    position: sticky;
+    top: 20px;
+    margin-right: 20px;
+}
+#Methode4{
+    height: 157px;
+    width: 150px;
+    background-color: #ce1b60;
+    position: sticky;
+    top: 20px;
+    margin-right: 20px;
+}
+.divD{
+   height: 157px;
+   width: 150px;
+   float: left;
+   background-color: rgb(165, 42, 132);
+   margin-right: 20px;
+}
+.classe1{
+     height: 157px;
+    width: 150px;
+    background-color: #ce1b60;
+    position: sticky;
+    top: 20px;
+    margin-right: 20px;
+}
+.classe2{
+    height: 157px;
+    width: 150px;
+    background-color: blue;
+    position: sticky;
+    top: 20px;
+    margin-right: 20px;
+}
+.classe3{
+    height: 157px;
+    width: 150px;
+    background-color: #ce1b60;
+    position: sticky;
+    top: 20px;
+    margin-right: 20px;
+}
+.cachee{
+    visibility: hidden;
+}
